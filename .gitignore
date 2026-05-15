@@ -1,0 +1,9 @@
+myenv/ 
+ffmpeg/ 
+downloads/ 
+.env 
+__pycache__/ 
+assets/ 
+backups/ 
+logs/ 
+temp/ 
